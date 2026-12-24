@@ -10,13 +10,14 @@
 <table align=center  size=120 border=5 style="background-color: lightyellow;"><tr><td>
 <br>
 <font size=4>
-&nbsp 4) Create role named apache under roles directory. <br><br>
+&nbsp 4) Create role named webserver under roles directory. <br><br>
 &nbsp a) Install httpd package and the service should be start and enabled at boot. &nbsp  <br>
-&nbsp b) Firewall rule to allow web server <br>
+&nbsp b) Add firewall rule to allow web server <br>
 &nbsp c) The index.html.j2 should contain <br>
 &nbsp &nbsp &nbsp &nbsp  My host is <b>HOST</b> on <b>IPADDRESS</b> <br>
 &nbsp &nbsp &nbsp Where <b>HOST</b> is fully qualified domain name. <br>
 &nbsp d) Create a playbook named newrole.yml and run the role in dev group. <br>
+&nbsp e) Push the webserver role and newrole.yml file to Git <br>
 
 </font><br>
 <inop></table><br>
