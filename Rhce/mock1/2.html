@@ -10,19 +10,20 @@
 <table align=center  size=120 border=5 style="background-color: lightyellow;"><tr><td>
 <br>
 <font size=4>
-&nbsp 2) Create a playbook called adhoc.yml for configuring repositories in all manage nodes. &nbsp <br><br>
+&nbsp 2) Create a playbook called repo.yml for configuring repositories in all manage nodes. &nbsp <br><br>
 &nbsp a) Name = baseosrepo <br>
 &nbsp &nbsp &nbsp Description = Baseos Description <br>
-&nbsp &nbsp &nbsp Url = http://content/rhel9.0/x86_64/dvd/BaseOS <br>
+&nbsp &nbsp &nbsp Url = http://content.example.com/rhel10.0/x86_64/dvd/BaseOS <br>
 &nbsp &nbsp &nbsp GPG is enabled <br>
-&nbsp &nbsp &nbsp Gpgkey = http://content.example.com/rhel9.0/x86_64/dvd/RPM-GPG-KEY-redhat-release <br>
+&nbsp &nbsp &nbsp Gpgkey = http://content.example.com/rhel10.0/x86_64/dvd/RPM-GPG-KEY-redhat-release <br>
 &nbsp &nbsp &nbsp Repository is enabled <br><br>
 &nbsp b) Name = appstreamrepo <br>
 &nbsp &nbsp &nbsp Description = App Description <br>
-&nbsp &nbsp &nbsp Url = http://content/rhel9.0/x86_64/dvd/AppStream <br>
+&nbsp &nbsp &nbsp Url = http://content.example.com/rhel10.0/x86_64/dvd/AppStream <br>
 &nbsp &nbsp &nbsp GPG is enabled <br>
-&nbsp &nbsp &nbsp Gpgkey = http://content.example.com/rhel9.0/x86_64/dvd/RPM-GPG-KEY-redhat-release <br>
+&nbsp &nbsp &nbsp Gpgkey = http://content.example.com/rhel10.0/x86_64/dvd/RPM-GPG-KEY-redhat-release <br>
 &nbsp &nbsp &nbsp Repository is enabled <br>
+&nbsp c) Push the repo.yml to Git <br>
 </font><br>
 <inop></table><br>
 <center><a href="javascript:history.back()"><img src="BACK.png" height="60px" width="60px" border="0"></a></center>
