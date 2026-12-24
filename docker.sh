@@ -13,7 +13,7 @@ echo -ne '##############             (50%)\r'
 
 # Container Configuration
 podman build -t mock1-webserver .    > /dev/null 2>&1
-podman run -d --name mock1-app --host mock1-webserver    > /dev/null 2>&1
+podman run -d --name mock1-app --network host mock1-webserver    > /dev/null 2>&1
 loginctl enable-linger root    > /dev/null 2>&1
 loginctl enable-linger student    > /dev/null 2>&1
 
