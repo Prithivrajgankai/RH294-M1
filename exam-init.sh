@@ -1,6 +1,6 @@
 #/bin/bash
 
-tar -xvf Rhce.tar  > /dev/null 2>&1
+#tar -xvf Rhce.tar  > /dev/null 2>&1
 
 echo -ne '#####                      (33%)\r'
 
