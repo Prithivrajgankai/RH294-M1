@@ -18,11 +18,6 @@ mkdir /var/www/html/Rhce/redhat-rhel_system_roles     > /dev/null 2>&1
 tar -zxf /var/www/html/Rhce/redhat-rhel_system_roles-1.0.0.tar.gz -C /var/www/html/Rhce/redhat-rhel_system_roles/    > /dev/null 2>&1
 systemctl  restart httpd   > /dev/null 2>&1
 
-#HOSTS="workstation servera serverb serverc serverd utility"
-#CONF="/etc/dnf/dnf.conf"
-
-for host in {workstation,servera,serverb,serverc,serverd,utility}; do ssh root@$host "sed -i 's|^exclude=python3\*|#exclude=python3*|' /etc/dnf/dnf.conf" ; done
-
 echo -ne '###################        (75%)\r'
 
 wget  localhost/Rhce/init-dns.sh  > /dev/null 2>&1
