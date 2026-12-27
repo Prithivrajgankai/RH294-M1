@@ -21,10 +21,7 @@ systemctl  restart httpd   > /dev/null 2>&1
 HOSTS="workstation servera serverb serverc serverd utility"
 CONF="/etc/dnf/dnf.conf"
 
-for host in $HOSTS; do
-  ssh -o BatchMode=yes -o ConnectTimeout=5 "root@$host" \
-    "sed -i 's|^exclude=python3\*|#exclude=python3*|' $CONF" > /dev/null 2>&1
-done
+for host in $HOSTS; do ssh -o BatchMode=yes -o ConnectTimeout=5 "root@$host" "sed -i 's|^exclude=python3\*|#exclude=python3*|' $CONF" ; done
 
 unset HOSTS CONF  > /dev/null 2>&1
 
