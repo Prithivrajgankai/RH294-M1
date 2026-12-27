@@ -2,7 +2,7 @@
 
 #tar -xvf Rhce.tar  > /dev/null 2>&1
 
-echo -ne '#####                      (33%)\r'
+echo -ne '#####                      (25%)\r'
 
 dnf install httpd -y     > /dev/null 2>&1
 systemctl enable --now  httpd   > /dev/null 2>&1
@@ -24,6 +24,7 @@ CONF="/etc/dnf/dnf.conf"
 for host in $HOSTS; do ssh -o BatchMode=yes -o ConnectTimeout=5 "root@$host" "sed -i 's|^exclude=python3\*|#exclude=python3*|' $CONF" ; done
 
 unset HOSTS CONF  > /dev/null 2>&1
+echo -ne '###################        (75%)\r'
 
 wget  localhost/Rhce/init-dns.sh  > /dev/null 2>&1
 sh init-dns.sh  > /dev/null 2>&1
